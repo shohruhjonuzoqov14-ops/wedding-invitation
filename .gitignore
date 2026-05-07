@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>To'y Taklifnomasi</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background: linear-gradient(135deg, #0b3d2e, #145c43);
+    color: white;
+    text-align: center;
+}
+
+/* Hero */
+.hero {
+    padding: 80px 20px 40px;
+}
+
+h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+.names {
+    font-size: 28px;
+    color: #ffd700;
+    margin-bottom: 20px;
+}
+
+.dua {
+    font-style: italic;
+    opacity: 0.9;
+}
+
+/* Card */
+.card {
+    background: rgba(255,255,255,0.08);
+    margin: 20px;
+    padding: 25px;
+    border-radius: 20px;
+    backdrop-filter: blur(8px);
+}
+
+.info {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* Button */
+.button {
+    margin-top: 20px;
+    display: inline-block;
+    padding: 12px 25px;
+    background: gold;
+    color: black;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+/* Footer */
+.footer {
+    margin-top: 40px;
+    font-size: 14px;
+    opacity: 0.7;
+    padding-bottom: 30px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="hero">
+    <h1>Bismillahir Rahmanir Rahim</h1>
+    <div class="names">SHOHRUH 🤍 SABINA</div>
+    <div class="dua">“Alloh taolo baxtimizni barakali qilsin”</div>
+</div>
+
+<div class="card">
+    <div class="info">
+        📅 Sana: <b>03.06.2026</b><br>
+        🕖 Vaqt: <b>19:00</b><br>
+        📍 Joy: <b>GOLDEN DIYDOR RESTORANI</b><br>
+        📌 Manzil: <b>Pastdarg‘om tumani</b>
+    </div>
+
+    <a class="button" href="https://maps.google.com" target="_blank">
+        📍 Lokatsiyani ochish
+    </a>
+</div>
+
+<div class="footer">
+    🤲 Sizni ushbu baxtli kunga taklif qilamiz
+</div>
+
+</body>
+</html>
